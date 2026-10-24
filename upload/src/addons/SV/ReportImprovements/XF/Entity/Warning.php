@@ -147,16 +147,7 @@ class Warning extends XFCP_Warning implements IReportResolver, RenderableContent
      */
     public function getResolveUser()
     {
-        $reporter = null;
-        if (!$this->User)
-        {
-            $reporter = $this->User;
-        }
-        if (!$reporter && $this->WarnedBy)
-        {
-            $reporter = $this->WarnedBy;
-        }
-        return $reporter;
+        return $this->WarnedBy;
     }
 
     protected function verifyTitle(string &$title): bool
