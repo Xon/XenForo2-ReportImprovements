@@ -1,0 +1,1 @@
+Only allow reactions on report comments. Existing reactions on user reports remain visible.
