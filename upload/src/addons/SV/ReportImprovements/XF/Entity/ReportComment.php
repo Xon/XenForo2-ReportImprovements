@@ -177,6 +177,11 @@ class ReportComment extends XFCP_ReportComment implements ViewableInterface, Dat
             return false;
         }
 
+        if ($this->is_report && (\XF::options()->svDisableReactionsOnUserReports ?? false))
+        {
+            return false;
+        }
+
         return $this->hasReportPermission('reportReact');
     }
 

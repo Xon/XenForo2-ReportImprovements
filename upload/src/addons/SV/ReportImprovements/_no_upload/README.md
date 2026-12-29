@@ -31,6 +31,7 @@ Note; when reports are sent to a forum, the warning<->report links can not be cr
 - When issuing a Warning, option to resolve any linked report.
 - Optional ability to log warnings into reports when they expire. This does not disrupt who the report was assigned to, and does not re-open the report.
 - Report Comment Reactions.
+  - The **Disable reactions on user reports** option limits reactions to comments. It is off by default.
 - Resolved Report Alerts are logged into Report Comments (as an explicit field).
 - Search report comments
 - Optional ability to search report comments by associated warning points, and warned user. (Requires Enhanced Search Improvements add-on)
